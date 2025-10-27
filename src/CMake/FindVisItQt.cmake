@@ -69,6 +69,8 @@ if(NOT QT_VERSION)
   endif()
 endif()
 
+VISIT_QT_DIR=$ENV{VISIT_QT_DIR} # TODO: MJ - Quick fix
+
 if(NOT DEFINED VISIT_QT_DIR)
     message(FATAL_ERROR "Qt installation directory not specified")
 endif()
